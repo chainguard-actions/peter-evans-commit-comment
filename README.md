@@ -9,6 +9,7 @@ Hardened by [Chainguard](https://www.chainguard.dev) from the upstream action at
 | Version | Tag | Upstream commit | Hardening report |
 |---------|-----|-----------------|------------------|
 | v4.0.0 | [`v4.0.0`](https://github.com/chainguard-actions/peter-evans-commit-comment/tree/v4.0.0) | [`f6d60c6`](https://github.com/peter-evans/commit-comment/commit/f6d60c65d05bb59f750fa51ad3de1d443ba0eb52) | [`HARDENING.md`](https://github.com/chainguard-actions/peter-evans-commit-comment/blob/v4.0.0/HARDENING.md) |
+| v4.0.1 | [`v4.0.1`](https://github.com/chainguard-actions/peter-evans-commit-comment/tree/v4.0.1) | [`0ac099c`](https://github.com/peter-evans/commit-comment/commit/0ac099c814bd5c671d3ce25e84f8ea48540feb0d) | [`HARDENING.md`](https://github.com/chainguard-actions/peter-evans-commit-comment/blob/v4.0.1/HARDENING.md) |
 
 ## Privacy
 
