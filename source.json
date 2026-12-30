@@ -1,6 +1,16 @@
 {
   "owner": "peter-evans",
   "repo": "commit-comment",
-  "version": "",
-  "url": "https://github.com/peter-evans/commit-comment"
+  "version": "v4.0.2",
+  "commit_sha": "5e35f6955d44a5396c4c66695177c430d0757660",
+  "url": "https://github.com/peter-evans/commit-comment",
+  "policy_sha": "374911c4be584df24e6da57af2d990570ef0f859",
+  "test_policy_sha": "843adf9e4b8f85d0c08b27b9d0b09dd094b54702",
+  "test_agent_version": "2",
+  "harden_agent_version": "2",
+  "dist_artifact": {
+    "gcs_uri": "gs://patch-actions-node-artifacts/dist-artifacts/peter-evans/commit-comment/v4.0.2/sha256-204a66e31e7bf2a71c446952e5d7a58bc848b2cd1147be63ddae27a3f8666849.tar.gz",
+    "sha256": "204a66e31e7bf2a71c446952e5d7a58bc848b2cd1147be63ddae27a3f8666849",
+    "size_bytes": 308517
+  }
 }
